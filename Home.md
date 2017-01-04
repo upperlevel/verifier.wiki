@@ -1,5 +1,5 @@
-1. [What is Verifier](#What-is-Verifier)
-2. [Simple setup](#Simple-setup)
+1. [What is Verifier](#what-is-verifier)
+2. [Simple setup](#simple-setup)
 3. More in depth
 
 ## What is Verifier
