@@ -1,6 +1,6 @@
 1. [What is Verifier](#what-is-verifier)
 2. [Simple setup](#simple-setup)
-3. More in depth
+3. [More](#more)
 
 ## What is Verifier
 ***
@@ -41,4 +41,9 @@ he assignments are in YAML format so it's suggested to use the .yml extension. T
 Once all of your students have completed the test (you can check the remaining ones with `ass uncommitted`) you need to close the server. **Closing bruteforcefully the console is dangerous** and should NOT be done in any case, to close the server in the proper way we need to execute the command `stop`.
 The server takes some seconds to shutdown because he needs to close every thread and every resource.
 
+***
+## More
+There are other things that can be used in the verifier, here's a list of paces that describes them:
+- [Console commands](Commands)
+- [SSL protection](SSL-protection)
 
